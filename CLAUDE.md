@@ -249,6 +249,12 @@ Bump `app/package.json` version → push → Actions builds `MasterDuelCompanion
 
 ## Open items / ideas
 
+- SEPARATE PROJECT (owner, Dec 19, 2026): the PvP duel game Chrono Duel (`Documents/chrono-duel`, repos `chrono-duel` +
+  `chrono-duel-engine`, formerly md-duel) no longer uses anything of this repo: it has its own decks table
+  (`game_decks`), its own copy of the combo helper and its own cards.json. The only thing shared is the Supabase
+  project's sign-ins (`profiles` / auth): a change there affects the game too. Work on the game in a session opened in
+  its own folder, with its own CLAUDE.md, not from here.
+
 - GUIDE CRAFTER (owner, Oct 2026): the app becomes a guide crafter on par with Master Duel Meta guides, not a lines
   generator; a UI restructure will follow (structure to be decided with the owner; the engine session prepares the guide
   data model + a proposed page structure). Engine roadmap, in order: unseen-archetype guide comparison (`bench/unseen`,
